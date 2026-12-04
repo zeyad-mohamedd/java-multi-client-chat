@@ -1,0 +1,90 @@
+May 14, 2025 9:30:02 AM Server main
+INFO: Server started on port 9998
+May 14, 2025 9:31:13 AM Server main
+INFO: New client connected: 127.0.0.1
+May 14, 2025 9:31:40 AM Server broadcast
+INFO: Broadcast: [09:31] ziad: ziad has joined the chat!
+May 14, 2025 9:32:53 AM Server main
+INFO: New client connected: 127.0.0.1
+May 14, 2025 9:33:20 AM Server main
+INFO: New client connected: 127.0.0.1
+May 14, 2025 9:33:26 AM Server broadcast
+INFO: Broadcast: [09:33] user2: user2 has joined the chat!
+May 14, 2025 9:33:32 AM Server broadcast
+INFO: Broadcast: [09:33] user3: user3 has joined the chat!
+May 14, 2025 9:34:49 AM Server$ClientHandler run
+INFO: Kicked client ziad for sending message: bad
+May 14, 2025 9:34:49 AM Server removeClient
+INFO: Client disconnected: ziad
+May 14, 2025 9:34:49 AM Server broadcast
+INFO: Broadcast: [09:34] Server: ziad has left the chat.
+May 14, 2025 9:35:30 AM Server broadcast
+INFO: Broadcast: [09:35] user2: hello
+May 14, 2025 9:35:42 AM Server broadcast
+INFO: Broadcast: [09:35] user3: hello
+May 14, 2025 9:35:58 AM Server removeClient
+INFO: Client disconnected: user2
+May 14, 2025 9:35:58 AM Server broadcast
+INFO: Broadcast: [09:35] Server: user2 has left the chat.
+May 14, 2025 9:39:51 AM Server main
+WARNING: [31mPort must be between 1024 and 65535. Using default port: 9998[0m
+May 14, 2025 9:39:51 AM Server main
+INFO: Server started on port 9998
+May 15, 2025 4:57:47 PM Server main
+INFO: Server started on port 9998
+May 15, 2025 4:57:59 PM Server main
+INFO: New client connected: 127.0.0.1
+May 15, 2025 4:58:01 PM Server broadcast
+INFO: Broadcast: [16:58] bfdj: bfdj has joined the chat!
+May 15, 2025 4:58:11 PM Server main
+INFO: New client connected: 127.0.0.1
+May 15, 2025 4:58:13 PM Server broadcast
+INFO: Broadcast: [16:58] fd: fd has joined the chat!
+May 15, 2025 4:58:25 PM Server main
+INFO: New client connected: 127.0.0.1
+May 15, 2025 4:58:26 PM Server broadcast
+INFO: Broadcast: [16:58] fd: fd has joined the chat!
+May 15, 2025 4:58:27 PM Server broadcast
+INFO: Broadcast: [16:58] fd: sdfsdf
+May 15, 2025 4:58:28 PM Server broadcast
+INFO: Broadcast: [16:58] fd: fdsfs
+May 15, 2025 4:58:31 PM Server broadcast
+INFO: Broadcast: [16:58] fd: dfsd
+May 15, 2025 4:58:32 PM Server broadcast
+INFO: Broadcast: [16:58] fd: f
+May 15, 2025 4:58:37 PM Server broadcast
+INFO: Broadcast: [16:58] fd: sdfsdfdfdssfwrr
+May 15, 2025 4:58:40 PM Server broadcast
+INFO: Broadcast: [16:58] bfdj: sfsfs
+May 15, 2025 4:58:42 PM Server broadcast
+INFO: Broadcast: [16:58] bfdj: fdsf
+May 15, 2025 5:01:33 PM Server main
+INFO: Server started on port 9998
+May 15, 2025 5:01:42 PM Server main
+INFO: New client connected: 127.0.0.1
+May 15, 2025 5:01:45 PM Server broadcast
+INFO: Broadcast: [17:01] ziad: ziad has joined the chat!
+May 15, 2025 5:01:54 PM Server main
+INFO: New client connected: 127.0.0.1
+May 15, 2025 5:01:56 PM Server broadcast
+INFO: Broadcast: [17:01] karim: karim has joined the chat!
+May 15, 2025 5:02:01 PM Server broadcast
+INFO: Broadcast: [17:02] karim: sdss
+May 15, 2025 5:02:03 PM Server broadcast
+INFO: Broadcast: [17:02] ziad: dsd
+May 15, 2025 5:08:12 PM Server main
+INFO: Server started on port 9998
+May 15, 2025 5:08:19 PM Server main
+INFO: New client connected: 127.0.0.1
+May 15, 2025 5:08:20 PM Server broadcast
+INFO: Broadcast: [17:08] fsfs: fsfs has joined the chat!
+May 15, 2025 5:08:55 PM Server main
+INFO: New client connected: 127.0.0.1
+May 15, 2025 5:08:56 PM Server broadcast
+INFO: Broadcast: [17:08] dasf: dasf has joined the chat!
+May 15, 2025 5:08:57 PM Server broadcast
+INFO: Broadcast: [17:08] dasf: sdfdsf
+May 15, 2025 5:08:59 PM Server broadcast
+INFO: Broadcast: [17:08] fsfs: sdfsd
+May 15, 2025 5:09:01 PM Server broadcast
+INFO: Broadcast: [17:09] fsfs: fdsf
