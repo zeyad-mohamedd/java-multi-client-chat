@@ -22,6 +22,34 @@ A group chat in Java, built for the Computer Networks course to copy the basic i
 
 Captured from a real local run of the code in `src/`: the server and two clients on `localhost:9777`, with scripted input. The console output was rendered into the image above.
 
+## 🖼️ Scenarios
+
+Every scenario below was run for real with the code in `src/`, one server and several clients on `localhost`, with scripted input. The console output of each window was rendered into the images, so the text is exactly what the programs printed.
+
+### 1. Four clients join
+
+Each client enters a name and the server announces it to everyone who is already connected.
+
+![Four clients join](docs/chat_four_joined.png)
+
+### 2. Messages are broadcast
+
+A message sent by one client reaches every other client, with a timestamp.
+
+![Broadcast](docs/chat_broadcast.png)
+
+### 3. A client leaves with /exit
+
+The server announces the departure and the remaining clients keep chatting.
+
+![Client leaves](docs/chat_client_left.png)
+
+### 4. Word filter and server not running
+
+A message containing the filtered word gets the sender kicked and the others are told. A client started with no server running reports a clear error and exits cleanly.
+
+![Filter and error](docs/chat_filter_and_errors.png)
+
 ## 📁 Files
 
 | File | Description |
