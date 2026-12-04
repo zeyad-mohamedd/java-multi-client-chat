@@ -1,0 +1,18 @@
+May 14, 2025 9:32:53 AM Client2 main
+INFO: Connected to server at localhost:9998
+May 14, 2025 9:35:58 AM Client2 main
+INFO: Client shutdown.
+May 15, 2025 4:58:11 PM Client2 main
+INFO: Connected to server at localhost:9998
+May 15, 2025 5:01:09 PM Client2 lambda$main$0
+WARNING: Connection to server lost: Connection reset
+May 15, 2025 5:01:14 PM Client2 main
+INFO: Client shutdown.
+May 15, 2025 5:01:54 PM Client2 main
+INFO: Connected to server at localhost:9998
+May 15, 2025 5:07:59 PM Client2 lambda$main$0
+WARNING: Connection to server lost: Connection reset
+May 15, 2025 5:08:01 PM Client2 main
+INFO: Client shutdown.
+May 15, 2025 5:08:55 PM Client3 main
+INFO: Connected to server at localhost:9998
