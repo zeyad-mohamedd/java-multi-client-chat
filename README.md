@@ -14,6 +14,14 @@ A group chat in Java, built for the Computer Networks course to copy the basic i
 - Logging to the console and to `server.log` / `client.log`
 - Clean shutdown and port reuse (`SO_REUSEADDR`)
 
+## 🎬 Demo
+
+![Chat demo](docs/chat_demo.gif)
+
+![Chat session](docs/chat_session.png)
+
+Captured from a real local run of the code in `src/`: the server and two clients on `localhost:9777`, with scripted input. The console output was rendered into the image above.
+
 ## 📁 Files
 
 | File | Description |
